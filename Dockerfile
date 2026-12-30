@@ -55,6 +55,7 @@ RUN test -n "$SNAPSHOT_SHA256" && \
 
 # 运行阶段：最终镜像
 FROM $NGINX_IMAGE
+RUN apk upgrade --no-cache
 
 ARG HIGRESS_SOURCE_COMMIT
 ARG PLUGIN_SERVER_SOURCE_COMMIT
