@@ -1,6 +1,6 @@
 # 构建阶段：处理插件和元数据
 ARG PYTHON_IMAGE=higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/python:3.11-alpine
-ARG NGINX_IMAGE=nginx:1.31.11-alpine3.24-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
+ARG NGINX_IMAGE=higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/nginx:alpine
 ARG ALPINE_MIRROR=""
 ARG USE_LOCAL_PLUGINS=false
 ARG SNAPSHOT_SHA256
